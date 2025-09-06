@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="149dp"
+        android:layout_height="133dp"
+        android:layout_marginTop="36dp"
+        android:background="@android:drawable/dialog_holo_light_frame"
+        android:padding="8dp"
+        android:src="@android:drawable/ic_menu_mapmode"
+        android:tint="#0383FA"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Autenticación Biométrica"
+        android:textColor="#1E88E5"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logoImageView" />
+
+    <EditText
+        android:id="@+id/nombreEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="36dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Nombre Completo"
+        android:inputType="textPersonName"
+        android:padding="16dp"
+        android:textColorHint="#757575"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.468"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/titleTextView"
+        app:layout_constraintWidth_max="400dp" />
+
+    <Spinner
+        android:id="@+id/nacionalidadSpinner"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:drawable/btn_dropdown"
+        android:padding="8dp"
+        app:layout_constraintEnd_toEndOf="@id/nombreEditText"
+        app:layout_constraintHorizontal_bias="0.531"
+        app:layout_constraintStart_toStartOf="@id/nombreEditText"
+        app:layout_constraintTop_toBottomOf="@id/nombreEditText"
+        app:layout_constraintWidth_max="400dp" />
+
+    <Spinner
+        android:id="@+id/metodoSpinner"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:background="@android:drawable/btn_dropdown"
+        android:padding="8dp"
+        app:layout_constraintEnd_toEndOf="@id/nombreEditText"
+        app:layout_constraintHorizontal_bias="0.531"
+        app:layout_constraintStart_toStartOf="@id/nombreEditText"
+        app:layout_constraintTop_toBottomOf="@id/nacionalidadSpinner"
+        app:layout_constraintWidth_max="400dp" />
+
+    <TextView
+        android:id="@+id/resultadoTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:minHeight="48dp"
+        android:textColor="#4CAF50"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@id/nombreEditText"
+        app:layout_constraintHorizontal_bias="0.531"
+        app:layout_constraintStart_toStartOf="@id/nombreEditText"
+        app:layout_constraintTop_toBottomOf="@id/metodoSpinner"
+        app:layout_constraintWidth_max="400dp" />
+
+    <Button
+        android:id="@+id/historialButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:background="@android:drawable/btn_default"
+        android:backgroundTint="#637EE0"
+        android:padding="16dp"
+        android:text="Ver Historial"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintWidth_max="400dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/nombreEditText"
+        app:layout_constraintStart_toStartOf="@id/nombreEditText" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
